@@ -4,6 +4,8 @@ An India route map plus a driveable 3D train. Built with Godot 4.3 and Blender (
 This is an early playable build. It is not photorealistic and is not affiliated with Indian Railways.
 
 ## Play
+**In a browser:** https://akash423610.github.io/rail-similator/ (desktop or phone, landscape; first load downloads about 38 MB)
+
 - Windows: unzip and run BharatRail2.exe. Windows may warn about an unsigned app.
 - Android: copy the APK to the phone, open it, and allow installing from that source. It is debug-signed.
 
